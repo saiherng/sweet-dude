@@ -22,8 +22,9 @@ Then go to http://localhost:8000.
 All in `index.html`:
 
 - **Hours:** the `H` list near the end of the script, in minutes after midnight, Sunday first
-- **Drinks:** the `D` list in the script
-- **Cream puff flavors:** the `names` list, with matching colors in the `F` list in the script
+- **Drinks:** the `D` list in the script. The number at the end of each line picks the photo, counting from 0 in the `cup` block
+- **Header photo:** the `big` image. If the new photo has a different shape, also update `R` (width/height) in the script
+- **Cream puff flavors:** the `names` list, with matching colors in the `F` list and photos in the `at` list in the script
 - **Crepes and waffles:** the `kitchen` section
 - **Colors:** `--custard`, `--espresso` and `--berry` at the top of the styles
 

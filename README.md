@@ -5,7 +5,7 @@ Website for SweetDude Coffee & Café, 9763 University Ave, Clive, Iowa.
 It is one static page with no build step.
 
 - `index.html`: the page, with its styles and scripts
-- `img/`: photos and logo
+- `img/`: photos and logo, saved as WebP to load quickly
 
 ## Preview
 
@@ -26,6 +26,7 @@ All in `index.html`:
 - **Header photo:** the `big` image. If the new photo has a different shape, also update `R` (width/height) in the script
 - **Cream puff flavors:** the `names` list, with matching colors in the `F` list and photos in the `at` list in the script
 - **Crepes and waffles:** the `kitchen` section
+- **Christmas touches:** the `festive` line in the script sets the dates (December 1 to January 1, Iowa time)
 - **Colors:** `--custard`, `--espresso` and `--berry` at the top of the styles
 
 Photos and logo belong to their owners and are not licensed for reuse.

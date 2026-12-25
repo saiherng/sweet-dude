@@ -2,10 +2,10 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SweetDude Coffee &amp; Café</title>
-<meta name="claude:search" content="Website for SweetDude Coffee & Café, a coffee shop in Clive, Iowa. Visitors scroll through real photos: arched windows of food photos that open up to fill the screen, a sliding row of cream puffs with their flavors, the story of the name, drinks, crepes and waffles, the cafe room lighting up bulb by bulb, a walk in through the storefront door, and hours, address and phone. Gold, red and espresso brown to match the logo. Also a cafe landing page or bakery site.">
+<meta name="claude:search" content="Website for SweetDude Coffee & Café, a coffee shop in Clive, Iowa. Visitors scroll through real photos: arched windows of food photos that open up to fill the screen, a sliding row of cream puffs, drinks filling glasses, crepes and waffles, a full priced menu with drinks and food tabs, the story of the name, the cafe room lighting up bulb by bulb, a walk in through the storefront door, and hours, address and phone. Gold, red and espresso brown to match the logo. Also a cafe landing page or bakery site.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;600&display=swap">
 <style>
-:root{color-scheme:light;--custard:#d6ab5d;--espresso:#2b110b;--berry:#a40d09;--milk:#fff;--nav:88px}@media(max-width:980px){:root{--nav:74px}}
+:root{color-scheme:light;--custard:#d6ab5d;--espresso:#2b110b;--berry:#a40d09;--milk:#fff;--nav:88px}@media(max-width:1220px){:root{--nav:74px}}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:calc(var(--nav) - 1px);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--custard);color:var(--espresso);font:400 17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
@@ -38,15 +38,15 @@ svg{display:block}
 .sheet.open{visibility:visible;transform:none}
 .sheet a{display:block;text-align:center;padding:9px 0;font:400 clamp(34px,11vw,54px)/1.05 "Bagel Fat One",Figtree,sans-serif;text-decoration:none}
 .sheet a:hover{color:var(--berry)}.sheet p{margin:22px auto 0;text-align:center}.sheet p a{display:inline-block;font:600 18px/1.4 Figtree,sans-serif;padding:10px;text-decoration:underline}
-@media(max-width:980px){.lk{display:none!important}.nav button{display:flex}.nav{padding:0 10px}.nav:not(.small-nav){height:calc(var(--nav) + 8px)}.nav .sign{width:140px;margin-left:-70px;height:136px}.sign img{height:114px}.nav.small-nav .sign{width:116px;margin-left:-58px;height:100px}.nav.small-nav .sign img{height:82px}.nav{grid-template-columns:minmax(0,1fr) 112px minmax(0,1fr)}.nav .go{padding:0 18px;min-height:48px;font-size:17px}}
-@media(min-width:981px){.sheet{display:none}}
+@media(max-width:1220px){.lk{display:none!important}.nav button{display:flex}.nav{padding:0 10px}.nav:not(.small-nav){height:calc(var(--nav) + 8px)}.nav .sign{width:140px;margin-left:-70px;height:136px}.sign img{height:114px}.nav.small-nav .sign{width:116px;margin-left:-58px;height:100px}.nav.small-nav .sign img{height:82px}.nav{grid-template-columns:minmax(0,1fr) 112px minmax(0,1fr)}.nav .go{padding:0 18px;min-height:48px;font-size:17px}}
+@media(min-width:1221px){.sheet{display:none}}
 </style>
 <header class="nav" id="nav">
-<div><button id="burger" aria-expanded="false" aria-controls="sheet"><i></i><span id="bl">Menu</span></button><a class="lk" href="#flavors">Cream puffs</a><a class="lk" href="#drinks">Drinks</a><a class="lk" href="#kitchen">Crepes &amp; waffles</a></div>
+<div><button id="burger" aria-expanded="false" aria-controls="sheet"><i></i><span id="bl">Menu</span></button><a class="lk" href="#full-menu">Menu</a><a class="lk" href="#flavors">Cream puffs</a><a class="lk" href="#drinks">Drinks</a><a class="lk" href="#kitchen">Crepes &amp; waffles</a></div>
 <a class="sign" href="#top"><img src="img/logo.webp" width="760" height="1100" alt="SweetDude Coffee &amp; Café, back to top"></a>
 <div class="r"><a class="lk" href="#story">Our story</a><a class="lk" href="https://www.instagram.com/sweetdudecoffee/">Instagram</a><a class="go" href="#visit">Visit us</a></div>
 </header>
-<nav class="sheet" id="sheet" aria-label="Menu"><a href="#flavors">Cream puffs</a><a href="#story">Our story</a><a href="#drinks">Drinks</a><a href="#kitchen">Crepes &amp; waffles</a><a href="#visit">Visit us</a><p><a href="tel:+15155090915">(515) 509-0915</a> <a href="https://www.instagram.com/sweetdudecoffee/">Instagram</a></p></nav>
+<nav class="sheet" id="sheet" aria-label="Menu"><a href="#full-menu">Full menu</a><a href="#flavors">Cream puffs</a><a href="#drinks">Drinks</a><a href="#kitchen">Crepes &amp; waffles</a><a href="#story">Our story</a><a href="#visit">Visit us</a><p><a href="tel:+15155090915">(515) 509-0915</a> <a href="https://www.instagram.com/sweetdudecoffee/">Instagram</a></p></nav>
 
 <style>
 .hero{position:relative;background:var(--berry);color:#f8e7bf}
@@ -83,6 +83,127 @@ h1{font-size:min(11.6vw,17.5svh)}
 </div></section>
 
 <style>
+.puffs{position:relative;background:var(--bg,#f3dfae);color:var(--fg,var(--espresso));transition:background-color .5s,color .5s}
+.move .puffs{height:420vh}
+.move .slide{position:sticky;top:0;height:100vh;height:100lvh;min-height:540px;overflow:hidden;display:grid;grid-template-columns:100%;align-content:center;gap:3.4svh;padding-top:112px}
+.names{list-style:none;margin:0;padding:0;display:flex;gap:.32em;width:max-content;font:400 min(24svh,15.5vw)/1.12 "Bagel Fat One",Figtree,sans-serif}
+.names li{white-space:nowrap}
+.snaps{position:relative;display:flex;gap:clamp(18px,3vw,44px);width:max-content;align-items:center}
+.snaps img{display:block;height:44svh;width:auto;border-radius:22px}
+html:not(.move) .slide{padding:60px 18px}
+html:not(.move) .names,html:not(.move) .snaps{width:auto;flex-wrap:wrap}html:not(.move) .names{font-size:46px}html:not(.move) .snaps{margin-top:26px}
+html:not(.move) .snaps img{height:240px;max-width:100%;object-fit:cover}
+@media(max-width:600px){.move .snaps img{max-width:82vw;object-fit:cover;object-position:42% 50%}}
+.under{padding:0 max(5vw,18px) clamp(60px,8vw,100px);font-size:19px}
+.move .under{padding-bottom:0;max-width:none}
+@media(max-width:600px){.names{font-size:15.5vw}.move .under{font-size:17px}}
+</style>
+<section class="puffs" id="flavors" aria-label="Cream puffs"><div class="slide" id="slide">
+<ul class="names" id="names"><li>Vanilla</li><li>Matcha</li><li>Crème brûlée</li><li>Chocolate</li></ul>
+<div class="snaps" id="snaps"><img loading="lazy" decoding="async" src="img/puff-box.webp" width="1200" height="1195" alt="A takeout box of three cream puffs: vanilla cream, matcha and crème brûlée"><img loading="lazy" decoding="async" src="img/puff-matcha.webp" width="740" height="690" alt="Cream puff under a thick coat of matcha cream"><img loading="lazy" decoding="async" src="img/puff-brulee.webp" width="982" height="1222" alt="Crème brûlée cream puff with a torched custard top on a wooden board"><img loading="lazy" decoding="async" src="img/lineup.webp" width="590" height="395" alt="Four cream puffs cut in half to show their fillings"><img loading="lazy" decoding="async" src="img/brulee.webp" width="517" height="584" alt="A cream puff topped with torched custard next to one cut open"></div>
+<p class="under">Our cream puffs: crackly sugar crust, custard cream inside. $4.50, or $5.25 for crème brûlée.</p>
+</div></section>
+
+<style>
+.drinks{background:#e9a23b;overflow:hidden}
+.drinks .hd2{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 60px}
+.drinks .hd2 p{font-size:clamp(17px,1.5vw,20px);max-width:34ch}
+.row4{list-style:none;margin:clamp(36px,5vw,70px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,46px)}
+.row4 li:nth-child(even){margin-top:clamp(28px,5vw,76px)}
+.tumbler{position:relative;aspect-ratio:100/140;transform-origin:50% 100%}
+.tumbler div{position:absolute;inset:0;clip-path:url(#tumbler);background:#f7d79a}
+.tumbler img{display:block;width:100%;height:100%;object-fit:cover;transition:scale .6s}
+.row4 li:hover img{scale:1.06}
+.row4 li:nth-child(1) img{object-position:66% 60%}.row4 li:nth-child(2) img{object-position:44% 50%}.row4 li:nth-child(3) img{object-position:66% 70%}.row4 li:nth-child(4) img{object-position:52% 50%}
+.tumbler svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.row4 h3{font-size:clamp(24px,2.5vw,36px);margin-top:20px}.row4 p{margin-top:8px}
+.also{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 50px;margin-top:clamp(40px,6vw,84px)}
+.also p{font:400 clamp(22px,2.6vw,36px)/1.25 "Bagel Fat One",Figtree,sans-serif;max-width:26em;text-wrap:balance}
+@media(max-width:860px){.row4{grid-template-columns:repeat(2,minmax(0,1fr));gap:34px 20px}.row4 li:nth-child(even){margin-top:36px}}
+</style>
+<section class="band drinks" id="drinks"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><clipPath id="tumbler" clipPathUnits="objectBoundingBox"><path d="M.03 0H.97Q1 0 .997 .03L.885 .94Q.877 1 .8 1H.2Q.123 1 .115 .94L.003 .03Q0 0 .03 0Z"/></clipPath></svg><div class="in">
+<div class="hd2"><h2>Something in a glass?</h2><p>Poured to order, hot or iced. Here are a few to start with.</p></div>
+<ul class="row4" id="glasses">
+<li><div class="tumbler"><div><img loading="lazy" decoding="async" src="img/thai-iced-coffee.webp" alt="Milk pouring into an iced coffee in a SweetDude cup"></div><svg viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true"><path d="M3 .8H97Q99.6 .8 99.2 4L88.1 131.5Q87.3 139.2 80 139.2H20Q12.7 139.2 11.9 131.5L.8 4Q.4 .8 3 .8Z" fill="none" stroke="#fff6e0" stroke-width="4" vector-effect="non-scaling-stroke"/></svg></div><h3>Thai iced coffee</h3><p>Strong coffee over ice, finished with a pour of milk.</p></li>
+<li><div class="tumbler"><div><img loading="lazy" decoding="async" src="img/matcha.webp" alt="Matcha latte in a glass mug with a heart in the foam"></div><svg viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true"><path d="M3 .8H97Q99.6 .8 99.2 4L88.1 131.5Q87.3 139.2 80 139.2H20Q12.7 139.2 11.9 131.5L.8 4Q.4 .8 3 .8Z" fill="none" stroke="#fff6e0" stroke-width="4" vector-effect="non-scaling-stroke"/></svg></div><h3>Matcha green tea latte</h3><p>Hot or iced, and lovely with oat milk.</p></li>
+<li><div class="tumbler"><div><img loading="lazy" decoding="async" src="img/window.webp" alt="Layered orange iced tea and espresso in a SweetDude cup by a sunny window"></div><svg viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true"><path d="M3 .8H97Q99.6 .8 99.2 4L88.1 131.5Q87.3 139.2 80 139.2H20Q12.7 139.2 11.9 131.5L.8 4Q.4 .8 3 .8Z" fill="none" stroke="#fff6e0" stroke-width="4" vector-effect="non-scaling-stroke"/></svg></div><h3>Thai iced tea</h3><p>Try it like this, with an espresso shot on top.</p></li>
+<li><div class="tumbler"><div><img loading="lazy" decoding="async" src="img/drink.webp" alt="Iced drink with whipped cream, chocolate drizzle and a cherry"></div><svg viewBox="0 0 100 140" preserveAspectRatio="none" aria-hidden="true"><path d="M3 .8H97Q99.6 .8 99.2 4L88.1 131.5Q87.3 139.2 80 139.2H20Q12.7 139.2 11.9 131.5L.8 4Q.4 .8 3 .8Z" fill="none" stroke="#fff6e0" stroke-width="4" vector-effect="non-scaling-stroke"/></svg></div><h3>Something festive</h3><p>Whipped cream, a chocolate drizzle and a cherry.</p></li>
+</ul>
+<div class="also"><p>Also pouring: brown sugar latte with coffee jelly, honey &amp; cinnamon latte, hojicha, London fog and Italian soda.</p><a class="btn" href="#full-menu">See the whole menu</a></div>
+</div></section>
+
+<style>
+.kitchen{background:var(--berry);color:#fff}
+.kitchen .top{padding-bottom:clamp(40px,6vw,80px)}
+.dish{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--b);color:var(--c);min-height:560px;overflow:hidden}
+.move .dish{position:sticky;top:var(--nav);height:calc(100vh - var(--nav));height:calc(100svh - var(--nav))}
+.dish:nth-child(even) figure{order:2}
+.dish figure{margin:0;overflow:hidden;position:relative;min-height:320px}
+.dish img{position:absolute;inset:-9% 0;width:100%;height:118%;object-fit:cover}
+.dish div{align-self:center;padding:40px max(5vw,22px)}
+.dish h3{font-size:clamp(40px,6.4vw,92px)}.dish p{margin-top:18px;font-size:clamp(17px,1.5vw,21px);max-width:34ch}
+@media(max-width:760px){.dish{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}.dish:nth-child(even) figure{order:0}.dish div{padding:24px 20px 34px}.dish p{margin-top:10px}}
+</style>
+<section class="kitchen" id="kitchen"><div class="band top"><div class="in"><h2>Stay for a plate.</h2></div></div>
+<div id="dishes">
+<article class="dish" style="--b:#d6ab5d;--c:#2b110b"><figure><img loading="lazy" decoding="async" src="img/crepe.webp" alt="Crepe on a grey plate topped with strawberries, banana slices, chocolate drizzle and whipped cream" style="object-position:30% 45%"></figure><div><h3>Nutella, strawberry &amp; banana</h3><p>On a crepe, with whipped cream and powdered sugar. $8.69</p></div></article>
+<article class="dish" style="--b:#f6e6bd;--c:#2b110b"><figure><img loading="lazy" decoding="async" src="img/waffles.webp" alt="Waffles covered in strawberries, blueberries and powdered sugar, with a croissant on a plate behind" style="object-position:40% 70%"></figure><div><h3>Berry waffles</h3><p>Butter, sugar, strawberries and blueberries on golden waffles. $7.69</p></div></article>
+<article class="dish" style="--b:#2b110b;--c:#f3d79c"><figure><img loading="lazy" decoding="async" src="img/brulee-crepe.webp" alt="Hand holding a rolled crepe in a paper cone, filled with strawberries and topped with torched custard" style="object-position:45% 55%"></figure><div><h3>Crème brûlée crepe</h3><p>Torched custard over strawberries, rolled in a cone you can carry.</p></div></article>
+</div>
+</section>
+
+<style>
+.board{background:#f6e6bd;color:var(--espresso)}
+.board .hd{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:22px 40px}
+.tabs{display:flex;gap:6px;padding:6px;border-radius:99px;background:var(--espresso)}
+.tabs button{min-height:48px;padding:0 28px;border:0;border-radius:99px;background:none;color:#f6e6bd;font:600 18px Figtree,system-ui,sans-serif;cursor:pointer;transition:background-color .3s,color .3s}
+.tabs [aria-selected=true]{background:var(--custard);color:var(--espresso)}.tabs :focus-visible{outline-color:#fff;outline-offset:-5px}
+.pane{margin-top:clamp(28px,4vw,52px)}.pane.show{animation:open .7s cubic-bezier(.3,0,.2,1)}
+@keyframes open{from{clip-path:inset(0 0 100% 0);transform:translateY(24px)}to{clip-path:inset(0);transform:none}}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:44px 6vw;align-items:start}
+.px{font-size:18px}.px caption{text-align:left;font:400 clamp(26px,2.8vw,36px)/1.1 "Bagel Fat One",Figtree,sans-serif;color:var(--berry);padding-bottom:12px}
+.px th,.px td{border:0!important;padding:10px 0;vertical-align:baseline}.px tbody tr{box-shadow:0 1px #2b110b2e}
+.px tbody th{text-align:left;font-weight:600;padding-right:14px}.px td,.px thead th{text-align:right;width:64px;font-variant-numeric:tabular-nums;white-space:nowrap}.px thead th{font-size:15px;padding:0 0 4px}.px thead th:first-child{width:auto}
+.px small{display:block;font-size:15px;line-height:1.45;font-weight:400;max-width:46ch;margin-top:2px}
+.grp{display:grid;gap:34px}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.mix{margin:clamp(34px,4vw,56px) 0 0;padding:clamp(22px,3vw,38px);border-radius:28px;background:var(--custard);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 32px}
+.cat{font-size:clamp(28px,3.4vw,44px);color:var(--berry);margin-bottom:20px}.sub .px caption,.past .px caption{font-size:clamp(21px,2vw,25px);color:inherit;padding-bottom:4px}.mix.past{display:block}
+.mix dt{font-weight:600;font-size:18px}.mix dd{margin:4px 0 0;font-size:16px;line-height:1.5}
+.sizes{margin-top:10px;font-size:18px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.mix{grid-template-columns:minmax(0,1fr)}.tabs{width:100%}.tabs button{flex:1}.px{font-size:17px}.px td,.px thead th{width:54px}}
+</style>
+<section class="band board" id="full-menu"><div class="in"><div class="hd"><div><h2>The whole menu</h2><p class="sizes">Hot drinks are 12 oz, iced drinks are 16 oz.</p></div><div class="tabs" role="tablist" aria-label="Menu"><button id="tab-drinks" role="tab" aria-selected="true" aria-controls="pane-drinks">Drinks</button><button id="tab-food" role="tab" aria-selected="false" aria-controls="pane-food" tabindex="-1">Food</button></div></div>
+<div class="pane" id="pane-drinks" role="tabpanel" aria-labelledby="tab-drinks"><div class="two"><div><table class="px"><caption>Espresso drinks</caption><thead><tr><th scope="col"><span class="vh">Drink</span></th><th scope="col">Hot</th><th scope="col">Iced</th></tr></thead><tbody><tr><th scope="row">Espresso</th><td>3.50</td><td>3.75</td></tr><tr><th scope="row">Americano</th><td>4.00</td><td>4.50</td></tr><tr><th scope="row">Cappuccino</th><td>5.00</td><td></td></tr><tr><th scope="row">Mocha or white mocha</th><td>5.50</td><td>5.75</td></tr><tr><th scope="row">Plain latte</th><td>5.00</td><td>5.25</td></tr><tr><th scope="row">Latte + flavor</th><td>5.25</td><td>5.50</td></tr><tr><th scope="row">Honey &amp; cinnamon latte</th><td>5.50</td><td>5.75</td></tr><tr><th scope="row">Brown sugar latte with coffee jelly</th><td></td><td>6.25</td></tr></tbody></table><dl class="mix"><div><dt>Flavors, all gluten free</dt><dd>Vanilla, French vanilla, caramel (+0.25), brown sugar (+0.25), spiced brown sugar, honey (+0.25), toasted marshmallow, almond, hazelnut, toffee nut, peppermint, lavender</dd></div><div><dt>Fruit syrups</dt><dd>Strawberry, raspberry, blueberry, coconut</dd></div><div><dt>Sugar-free flavors</dt><dd>Vanilla, caramel, hazelnut, chocolate</dd></div><div><dt>Milk</dt><dd>Whole, 2%, oat (+1.00), almond (+1.00), half &amp; half (+0.75), heavy cream (+1.25)</dd></div></dl></div><table class="px"><caption>Non-espresso drinks</caption><thead><tr><th scope="col"><span class="vh">Drink</span></th><th scope="col">Hot</th><th scope="col">Iced</th></tr></thead><tbody><tr><th scope="row">Thai iced coffee</th><td></td><td>5.25</td></tr><tr><th scope="row">Thai iced tea<small>Add an espresso shot, +1.50</small></th><td></td><td>5.25</td></tr><tr><th scope="row">Matcha green tea latte</th><td>5.35</td><td>5.55</td></tr><tr><th scope="row">Hojicha latte</th><td>5.00</td><td>5.25</td></tr><tr><th scope="row">Chai latte<small>Add an espresso shot to any tea latte, +1.00</small></th><td>5.00</td><td>5.35</td></tr><tr><th scope="row">London fog<small>Earl Grey tea latte</small></th><td>5.50</td><td></td></tr><tr><th scope="row">Hot tea<small>Rishi organic tea: English breakfast, Earl Grey, jasmine, jade cloud, matcha super green, yuzu peach green, blueberry, peppermint (D), lavender mint (D), hibiscus (D)</small></th><td>4.50</td><td></td></tr><tr><th scope="row">Italian soda<small>Strawberry, pineapple, kiwi, mango, blueberry, peach, white peach, raspberry, strawberry + blueberry, or mix any two</small></th><td></td><td>4.75</td></tr><tr><th scope="row">Hot chocolate</th><td>4.75</td><td></td></tr></tbody></table></div></div>
+<div class="pane" id="pane-food" role="tabpanel" aria-labelledby="tab-food"><h3 class="cat">Crepes &amp; waffles</h3><div class="two sub"><div class="grp"><table class="px"><caption>Nutella</caption><tbody><tr><th scope="row">Nutella</th><td>7.25</td></tr><tr><th scope="row">Nutella + strawberry</th><td>8.00</td></tr><tr><th scope="row">Nutella + banana</th><td>8.00</td></tr><tr><th scope="row">Nutella + strawberry &amp; banana</th><td>8.69</td></tr></tbody></table><table class="px"><caption>Sweet cream cheese</caption><tbody><tr><th scope="row">Sweet cream cheese + strawberry</th><td>8.25</td></tr><tr><th scope="row">Sweet cream cheese + Oreo</th><td>8.00</td></tr></tbody></table></div><div class="grp"><table class="px"><caption>Plain</caption><tbody><tr><th scope="row">Butter + sugar</th><td>6.00</td></tr><tr><th scope="row">Butter + sugar + strawberry</th><td>7.00</td></tr><tr><th scope="row">Butter + sugar + blueberry</th><td>7.00</td></tr><tr><th scope="row">Butter + sugar + berries</th><td>7.69</td></tr></tbody></table><table class="px"><caption>With more on top</caption><tbody><tr><th scope="row">Apple cinnamon + honey</th><td>8.69</td></tr><tr><th scope="row">Chocolate sauce + brownie + ice cream</th><td>8.69</td></tr><tr><th scope="row">Strawberry sauce + strawberry + ice cream</th><td>8.69</td></tr></tbody></table></div></div>
+<div class="mix past"><h3 class="cat">Pastries &amp; dessert</h3><div class="two"><table class="px"><caption>Cream puffs</caption><tbody><tr><th scope="row">Choux cream<small>Filled with custard cream: vanilla, chocolate or green tea/matcha</small></th><td>4.50</td></tr><tr><th scope="row">Crème brûlée choux cream</th><td>5.25</td></tr></tbody></table><table class="px"><caption>More sweets</caption><tbody><tr><th scope="row">Croissant<small>Homemade butter croissant</small></th><td>4.25</td></tr><tr><th scope="row">Affogato<small>Vanilla ice cream, an espresso shot and Biscoff cookie crumbles</small></th><td>5.00</td></tr></tbody></table></div></div></div>
+</div></section>
+
+<style>
+.season{background:var(--custard);color:var(--espresso);padding:clamp(50px,7vw,90px) 0;overflow:hidden}
+.season .big{white-space:nowrap;font-size:clamp(46px,9vw,128px);line-height:1.12;width:max-content}
+.season p.n{margin:26px max(5vw,18px) 0}
+</style>
+<section class="season" aria-label="Seasonal drinks"><div class="big" id="r1">Pumpkin pie latte&ensp;Apple pie chai&ensp;Pumpkin white mocha&ensp;</div><div class="big" id="r2">Spiced brown sugar latte&ensp;Pumpkin chai&ensp;Whatever’s next&ensp;</div>
+<p class="n">The seasonal list changes through the year. These are fall favorites. <a href="https://www.instagram.com/sweetdudecoffee/">See what’s pouring now on Instagram</a>.</p></section>
+
+<style>
+.story{background:var(--espresso);color:#f3d79c}
+.say{font-size:clamp(34px,6.4vw,88px);line-height:1.04;max-width:17ch}
+.say span{transition:opacity .25s}
+.story .cols{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:32px 6vw;align-items:center;margin-top:clamp(44px,6vw,90px);color:#fff}
+.local{margin:0;border-radius:28px;overflow:hidden;aspect-ratio:1/1.24;position:relative}
+.local img{position:absolute;left:0;top:-3%;width:100%;height:106%;object-fit:cover;object-position:35% 0}
+.story h3{font-size:clamp(34px,4.4vw,60px);color:#f3d79c}.story h3~p{margin-top:16px;font-size:clamp(17px,1.5vw,20px)}
+@media(max-width:700px){.story .cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band story" id="story"><div class="in">
+<p class="big say" id="say">In college, whenever we finally finished a project, someone would say, “Sweet, dude.” So that’s what we named the café.</p>
+<div class="cols"><figure class="local"><img loading="lazy" decoding="async" id="local" src="img/local.webp" alt="Bags of Fat Cup Coffee Company beans on a rack in the café, beside a glass case of cream puffs and croissants"></figure>
+<div><h3>Locally owned, Iowa stocked.</h3><p>We buy quality Iowa products where we can. The beans on our shelf come from Fat Cup Coffee Company, a family-owned roaster in Waterloo.</p><p>We make our pastries here, fresh each day. When the case is empty, it’s empty until morning.</p></div></div>
+</div></section>
+
+<style>
 .room{position:relative;background:#1a0a06;color:#fff}
 .move .room{height:300vh}
 .room .view{position:relative;overflow:hidden}
@@ -106,106 +227,6 @@ html:not(.move) .dust{display:none}
 </style>
 <section class="room" id="room"><div class="view"><div class="scene" id="scene"><img loading="lazy" decoding="async" src="img/inside.webp" width="1616" height="1080" alt="Inside SweetDude: string lights over wooden tables, red walls covered in gold frames, and the espresso bar"><div class="dim" id="dim"></div><i style="left:86.6%;top:10.0%;--d:3.5s;--w:-3.1s"></i><i style="left:63.1%;top:35.3%;--d:4.6s;--w:-4.3s"></i><i style="left:21.2%;top:25.5%;--d:5.1s;--w:-0.4s"></i><i style="left:60.6%;top:15.3%;--d:4.3s;--w:-3.4s"></i><i style="left:46.2%;top:17.9%;--d:4.0s;--w:-0.9s"></i><i style="left:81.1%;top:22.3%;--d:3.9s;--w:-0.4s"></i><i style="left:84.6%;top:20.3%;--d:5.2s;--w:-4.3s"></i><i style="left:55.4%;top:39.6%;--d:4.1s;--w:-1.5s"></i><i style="left:34.0%;top:25.7%;--d:5.1s;--w:-2.9s"></i><i style="left:77.2%;top:14.8%;--d:5.1s;--w:-4.2s"></i><i style="left:77.8%;top:24.5%;--d:4.0s;--w:-2.1s"></i><i style="left:57.7%;top:37.9%;--d:4.3s;--w:-2.2s"></i><i style="left:31.5%;top:13.1%;--d:3.1s;--w:-1.5s"></i><i style="left:60.0%;top:18.8%;--d:4.9s;--w:-0.2s"></i><i style="left:2.2%;top:32.6%;--d:2.7s;--w:-3.1s"></i><i style="left:97.3%;top:11.1%;--d:3.4s;--w:-2.7s"></i><i style="left:13.4%;top:11.8%;--d:3.9s;--w:-1.7s"></i><i style="left:54.6%;top:24.8%;--d:5.4s;--w:-1.0s"></i><i style="left:71.7%;top:23.6%;--d:3.8s;--w:-1.0s"></i><i style="left:60.1%;top:37.5%;--d:4.4s;--w:-1.4s"></i><i style="left:18.1%;top:3.2%;--d:3.6s;--w:-3.7s"></i><i style="left:68.3%;top:26.4%;--d:3.5s;--w:-2.8s"></i><i style="left:11.8%;top:17.3%;--d:5.1s;--w:-0.5s"></i><i style="left:27.8%;top:16.7%;--d:2.8s;--w:-1.1s"></i><i style="left:70.8%;top:7.6%;--d:4.7s;--w:-3.1s"></i><i style="left:53.2%;top:1.1%;--d:3.3s;--w:-1.7s"></i><i style="left:66.0%;top:34.7%;--d:3.1s;--w:-2.3s"></i><i style="left:6.8%;top:21.5%;--d:2.7s;--w:-3.5s"></i><i style="left:42.1%;top:17.2%;--d:5.1s;--w:-4.8s"></i><i style="left:7.9%;top:29.0%;--d:4.7s;--w:-4.8s"></i><i class="big-b" style="left:71.2%;top:31.9%;--d:6s;--w:-1s"></i><i class="big-b" style="left:95.6%;top:21.5%;--d:6s;--w:-1s"></i></div><div class="dust" aria-hidden="true"><b style="left:6%;--s:6px;--d:22s;--w:-16s;--x:-11px"></b><b style="left:91%;--s:8px;--d:20s;--w:-6s;--x:-37px"></b><b style="left:45%;--s:5px;--d:15s;--w:-19s;--x:-20px"></b><b style="left:5%;--s:4px;--d:13s;--w:-16s;--x:-16px"></b><b style="left:31%;--s:5px;--d:22s;--w:-8s;--x:-35px"></b><b style="left:9%;--s:4px;--d:13s;--w:-14s;--x:-42px"></b><b style="left:8%;--s:7px;--d:14s;--w:-20s;--x:-45px"></b><b style="left:53%;--s:9px;--d:16s;--w:-20s;--x:-3px"></b><b style="left:26%;--s:7px;--d:11s;--w:-8s;--x:-30px"></b><b style="left:86%;--s:10px;--d:16s;--w:-1s;--x:-29px"></b><b style="left:26%;--s:5px;--d:14s;--w:-17s;--x:-43px"></b><b style="left:9%;--s:10px;--d:17s;--w:-20s;--x:-12px"></b><b style="left:87%;--s:9px;--d:20s;--w:-15s;--x:-1px"></b><b style="left:13%;--s:5px;--d:21s;--w:-18s;--x:51px"></b><b style="left:35%;--s:9px;--d:20s;--w:-13s;--x:38px"></b><b style="left:53%;--s:9px;--d:19s;--w:-5s;--x:51px"></b></div>
 <div class="say2" id="glow"><h2>Get cozy.</h2><p>Bring a friend, a deadline or a book. The room is small, and you’re welcome in it.</p><ul><li>Free Wi-Fi</li><li>Plenty of outlets</li><li>Wheelchair accessible</li></ul></div></div></section>
-
-<style>
-.puffs{position:relative;background:var(--bg,#f3dfae);color:var(--fg,var(--espresso));transition:background-color .5s,color .5s}
-.move .puffs{height:420vh}
-.move .slide{position:sticky;top:0;height:100vh;height:100lvh;min-height:540px;overflow:hidden;display:grid;grid-template-columns:100%;align-content:center;gap:3.4svh;padding-top:112px}
-.names{list-style:none;margin:0;padding:0;display:flex;gap:.32em;width:max-content;font:400 min(24svh,15.5vw)/1.12 "Bagel Fat One",Figtree,sans-serif}
-.names li{white-space:nowrap}
-.snaps{position:relative;display:flex;gap:clamp(18px,3vw,44px);width:max-content;align-items:center}
-.snaps img{display:block;height:44svh;width:auto;border-radius:22px}
-html:not(.move) .slide{padding:60px 18px}
-html:not(.move) .names,html:not(.move) .snaps{width:auto;flex-wrap:wrap}html:not(.move) .names{font-size:46px}html:not(.move) .snaps{margin-top:26px}
-html:not(.move) .snaps img{height:240px;max-width:100%;object-fit:cover}
-@media(max-width:600px){.move .snaps img{max-width:82vw;object-fit:cover;object-position:42% 50%}}
-.under{padding:0 max(5vw,18px) clamp(60px,8vw,100px);font-size:19px}
-.move .under{padding-bottom:0;max-width:none}
-@media(max-width:600px){.names{font-size:15.5vw}.move .under{font-size:17px}}
-</style>
-<section class="puffs" id="flavors" aria-label="Cream puffs"><div class="slide" id="slide">
-<ul class="names" id="names"><li>Vanilla</li><li>Matcha</li><li>Crème brûlée</li><li>Coffee</li><li>Chocolate</li></ul>
-<div class="snaps" id="snaps"><img loading="lazy" decoding="async" src="img/puff-box.webp" width="1200" height="1195" alt="A takeout box of three cream puffs: vanilla cream, matcha and crème brûlée"><img loading="lazy" decoding="async" src="img/puff-matcha.webp" width="740" height="690" alt="Cream puff under a thick coat of matcha cream"><img loading="lazy" decoding="async" src="img/puff-brulee.webp" width="982" height="1222" alt="Crème brûlée cream puff with a torched custard top on a wooden board"><img loading="lazy" decoding="async" src="img/lineup.webp" width="590" height="395" alt="Four cream puffs cut in half to show their fillings"><img loading="lazy" decoding="async" src="img/brulee.webp" width="517" height="584" alt="A cream puff topped with torched custard next to one cut open"></div>
-<p class="under">Our cream puffs: crackly sugar crust, custard cream inside. Flavors rotate.</p>
-</div></section>
-
-<style>
-.story{background:var(--espresso);color:#f3d79c}
-.say{font-size:clamp(34px,6.4vw,88px);line-height:1.04;max-width:17ch}
-.say span{transition:opacity .25s}
-.story .cols{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:32px 6vw;align-items:center;margin-top:clamp(44px,6vw,90px);color:#fff}
-.local{margin:0;border-radius:28px;overflow:hidden;aspect-ratio:1/1.24;position:relative}
-.local img{position:absolute;left:0;top:-3%;width:100%;height:106%;object-fit:cover;object-position:35% 0}
-.story h3{font-size:clamp(34px,4.4vw,60px);color:#f3d79c}.story h3~p{margin-top:16px;font-size:clamp(17px,1.5vw,20px)}
-@media(max-width:700px){.story .cols{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band story" id="story"><div class="in">
-<p class="big say" id="say">In college, whenever we finally finished a project, someone would say, “Sweet, dude.” So that’s what we named the café.</p>
-<div class="cols"><figure class="local"><img loading="lazy" decoding="async" id="local" src="img/local.webp" alt="Bags of Fat Cup Coffee Company beans on a rack in the café, beside a glass case of cream puffs and croissants"></figure>
-<div><h3>Locally owned, Iowa stocked.</h3><p>We buy quality Iowa products where we can. The beans on our shelf come from Fat Cup Coffee Company, a family-owned roaster in Waterloo.</p><p>We make our pastries here, fresh each day. When the case is empty, it’s empty until morning.</p></div></div>
-</div></section>
-
-<style>
-.drinks{background:var(--milk)}
-.pour{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,44%);gap:5vw;margin-top:clamp(20px,4vw,50px)}
-.pour ol{list-style:none;margin:0;padding:0 0 12vh}
-.pour li{padding:clamp(26px,6.5vh,58px) 0;opacity:.6;transition:opacity .3s}
-html:not(.move) .pour li,.pour li.on{opacity:1}
-.pour h3{font-size:clamp(29px,4.6vw,60px)}.pour li p{margin-top:8px}
-.cup{position:sticky;top:calc(var(--nav) + 5vh);height:calc(88vh - var(--nav));align-self:start;overflow:hidden;border-radius:28px;background:var(--espresso)}
-.cup figure{position:absolute;inset:0;margin:0;clip-path:circle(0 at 50% 60%);transition:clip-path .8s cubic-bezier(.6,0,.2,1)}
-.cup figure.on{clip-path:circle(125% at 50% 60%)}
-.cup img{display:block;width:100%;height:100%;object-fit:cover}
-.cup figcaption{position:absolute;left:14px;bottom:14px;right:14px;width:fit-content;background:#fff;color:var(--espresso);border-radius:22px;padding:6px 16px;font-weight:600;font-size:16px;line-height:1.35}
-html:not(.move) .cup{position:static;height:auto;background:none;overflow:visible;display:grid;gap:16px;border-radius:0}html:not(.move) .cup figure{position:relative;inset:auto;clip-path:none}html:not(.move) .cup img{border-radius:20px;height:auto}
-@media(max-width:600px){.pour{grid-template-columns:minmax(0,1fr) 46%;gap:14px}.pour h3{font-size:26px}.cup{height:58vh;top:22vh;border-radius:20px}.cup figcaption{left:8px;bottom:8px;right:8px;font-size:14px;padding:5px 12px}}
-</style>
-<section class="band drinks" id="drinks"><div class="in"><h2>Something in a glass?</h2>
-<div class="pour"><ol id="menu"></ol>
-<div class="cup" id="cup">
-<figure class="on"><img loading="lazy" decoding="async" src="img/thai-iced-coffee.webp" alt="Milk pouring from a steel pitcher into an iced coffee in a SweetDude cup" style="object-position:62% 60%"><figcaption>Thai iced coffee</figcaption></figure>
-<figure><img loading="lazy" decoding="async" src="img/matcha.webp" alt="Matcha latte in a glass mug with a heart in the foam" style="object-position:46% 50%"><figcaption>Matcha latte</figcaption></figure>
-<figure><img loading="lazy" decoding="async" src="img/window.webp" alt="Layered iced drink in a SweetDude cup beside a plant in a sunny window" style="object-position:66% 70%"><figcaption>Iced, in the sun</figcaption></figure>
-<figure><img loading="lazy" decoding="async" src="img/drink.webp" alt="Iced drink with whipped cream, chocolate drizzle and a cherry" style="object-position:52% 50%"><figcaption>Dressed up for the holidays</figcaption></figure>
-</div></div></div></section>
-
-<style>
-.kitchen{background:var(--berry);color:#fff}
-.kitchen .top{padding-bottom:clamp(40px,6vw,80px)}
-.dish{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--b);color:var(--c);min-height:560px;overflow:hidden}
-.move .dish{position:sticky;top:var(--nav);height:calc(100vh - var(--nav));height:calc(100svh - var(--nav))}
-.dish:nth-child(even) figure{order:2}
-.dish figure{margin:0;overflow:hidden;position:relative;min-height:320px}
-.dish img{position:absolute;inset:-9% 0;width:100%;height:118%;object-fit:cover}
-.dish div{align-self:center;padding:40px max(5vw,22px)}
-.dish h3{font-size:clamp(40px,6.4vw,92px)}.dish p{margin-top:18px;font-size:clamp(17px,1.5vw,21px);max-width:34ch}
-.kitchen .more{position:relative;overflow:hidden;background:var(--berry)}
-.more ul{list-style:none;margin:0;padding:0}
-.more li{padding:clamp(12px,1.6vw,20px) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:4px 40px;align-items:center}
-.more li+li{border-top:2px solid #ffffff40}
-.more h3{font-size:clamp(28px,4.6vw,60px);color:#f6d999}
-@media(max-width:760px){.more li{grid-template-columns:minmax(0,1fr)}.dish{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}.dish:nth-child(even) figure{order:0}.dish div{padding:24px 20px 34px}.dish p{margin-top:10px}}
-</style>
-<section class="kitchen" id="kitchen"><div class="band top"><div class="in"><h2>Stay for a plate.</h2></div></div>
-<div id="dishes">
-<article class="dish" style="--b:#d6ab5d;--c:#2b110b"><figure><img loading="lazy" decoding="async" src="img/crepe.webp" alt="Crepe on a grey plate topped with strawberries, banana slices, chocolate drizzle and whipped cream" style="object-position:30% 45%"></figure><div><h3>Strawberry banana crepe</h3><p>Fresh strawberries and banana, a chocolate drizzle, whipped cream and powdered sugar.</p></div></article>
-<article class="dish" style="--b:#f6e6bd;--c:#2b110b"><figure><img loading="lazy" decoding="async" src="img/waffles.webp" alt="Waffles covered in strawberries, blueberries and powdered sugar, with a croissant on a plate behind" style="object-position:40% 70%"></figure><div><h3>Berry waffles</h3><p>Golden waffles with strawberries, blueberries and a snowfall of powdered sugar.</p></div></article>
-<article class="dish" style="--b:#2b110b;--c:#f3d79c"><figure><img loading="lazy" decoding="async" src="img/brulee-crepe.webp" alt="Hand holding a rolled crepe in a paper cone, filled with strawberries and topped with torched custard" style="object-position:45% 55%"></figure><div><h3>Crème brûlée crepe</h3><p>Torched custard over strawberries, rolled in a cone you can carry.</p></div></article>
-</div>
-<div class="band more"><div class="in"><ul id="plates">
-<li><h3>Strawberry crepe</h3><p>With sweet cream cheese, folded while it’s warm.</p></li>
-<li><h3>Nutella banana crepe</h3><p>The one to split. Or don’t.</p></li>
-<li><h3>Croissant</h3><p>Good on its own. Better with a latte.</p></li>
-<li><h3>Australian meat pie</h3><p>Flaky, savory and small enough to hold in one hand.</p></li>
-</ul></div></div></section>
-
-<style>
-.season{background:var(--espresso);color:#f3d79c;padding:clamp(50px,7vw,90px) 0;overflow:hidden}
-.season .big{white-space:nowrap;font-size:clamp(46px,9vw,128px);line-height:1.12;width:max-content}
-.season p.n{margin:26px max(5vw,18px) 0}
-</style>
-<section class="season" aria-label="Seasonal drinks"><div class="big" id="r1">Pumpkin pie latte&ensp;Apple pie chai&ensp;Pumpkin white mocha&ensp;</div><div class="big" id="r2">Spiced brown sugar latte&ensp;Pumpkin chai&ensp;Whatever’s next&ensp;</div>
-<p class="n">The seasonal list changes through the year. These are fall favorites. <a href="https://www.instagram.com/sweetdudecoffee/">See what’s pouring now on Instagram</a>.</p></section>
 
 <style>
 .front{position:relative;background:#1d5ba8;color:#fff}
@@ -250,7 +271,7 @@ footer p{max-width:none;margin-top:26px}
 <footer><img loading="lazy" decoding="async" id="bye" src="img/logo.webp" width="760" height="1100" alt="SweetDude Coffee &amp; Café, established 2022"><p>9763 University Ave, Clive, Iowa</p></footer>
 <style>
 .move .cozy,.move .room .say2{padding-bottom:calc(clamp(28px,6vh,60px) + 100lvh - 100svh)}.move .slide{padding-bottom:calc(100lvh - 100svh)}
-@media(max-width:700px),(max-height:520px){.move .hero{height:240vh}.move .room{height:220vh}.move .puffs{height:310vh}.move .front{height:230vh}.pour li{padding:4.2vh 0}.pour ol{padding-bottom:8vh}}
+@media(max-width:700px),(max-height:520px){.move .hero{height:240vh}.move .room{height:220vh}.move .puffs{height:310vh}.move .front{height:230vh}}
 /* short phones held upright */
 @media(max-width:600px) and (max-height:720px){.hi{padding-top:142px;padding-bottom:18px;gap:18px}h1{font-size:16vw}.hi div{gap:18px}.hi p{font-size:16px;line-height:1.4}}
 /* phones held sideways */
@@ -263,7 +284,7 @@ footer p{max-width:none;margin-top:26px}
 .move .cozy,.move .room .say2{padding-top:16vh}.room .say2 h2,.cozy h2{font-size:44px}.room p,.cozy p{font-size:16px;margin-top:6px}.room ul{font-size:16px;margin-top:6px}
 .move .slide{padding-top:66px;gap:8px}.names{font-size:min(20svh,15vw)}.snaps img{height:42svh}.move .under{font-size:15px;max-width:none}
 .dish{min-height:0}.dish figure{min-height:0}.dish div{padding:16px 5vw}.dish h3{font-size:clamp(28px,5vw,44px)}.dish p{font-size:16px;margin-top:8px}
-.cup{top:calc(var(--nav) + 12px);height:calc(100svh - var(--nav) - 24px)}.front h2{font-size:40px}.band{padding-block:56px}
+.front h2{font-size:40px}.band{padding-block:56px}
 }
 @media(max-height:520px) and (min-width:761px){.kitchen .top{padding-bottom:36px}}
 </style>
@@ -287,13 +308,11 @@ html:not(.move) .snow,html:not(.move) .glint{display:none}
 {
 const $=i=>document.getElementById(i),C=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),S=x=>(x=C(x),x*x*(3-2*x));
 // background and text color for each cream puff flavor
-const F=[['#f6e6bd','#2b110b'],['#a9c25c','#1f2a0a'],['#e9a23b','#2b110b'],['#8a4a2a','#fff'],['#2b110b','#f3d79c']];
-// each drink: name, description, which photo to show (order of the figures in #cup)
-const D=[['Thai iced coffee','Strong coffee over ice, finished with a pour of milk.',0],['Matcha latte','Green tea and milk. Lovely with oat milk.',1],['Crème brûlée latte','Espresso and milk with caramelized sugar.',2],['Banana brûlée latte','Ripe banana, burnt sugar, espresso.',2],['Iced caramel latte','Cold, sweet and dependable.',2],['Coffee jelly latte','Soft cubes of coffee jelly under a cold latte.',2],['Mocha','Chocolate and espresso, on good terms.',3],['Italian soda','Bright, fizzy and coffee-free.',3]];
+const F=[['#f6e6bd','#2b110b'],['#a9c25c','#1f2a0a'],['#e9a23b','#2b110b'],['#2b110b','#f3d79c']];
+const glasses=[...document.querySelectorAll('.tumbler')];
 const bulbs=[...document.querySelectorAll('#scene i')];
-const cups=[...document.querySelectorAll('#cup figure')];let shown=0,zTop=1;
-$('menu').innerHTML=D.map(d=>`<li><h3>${d[0]}</h3><p>${d[1]}</p></li>`).join('');
-const li=[...$('menu').children],names=[...$('names').children],plates=[...document.querySelectorAll('#plates h3')],dishes=[...document.querySelectorAll('.dish img')],root=document.documentElement,still=matchMedia('(prefers-reduced-motion:reduce)');
+
+const names=[...$('names').children],dishes=[...document.querySelectorAll('.dish img')],root=document.documentElement,still=matchMedia('(prefers-reduced-motion:reduce)');
 // story words light up
 const say=$('say');say.innerHTML=say.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' ');const words=[...say.children];
 // scrolling strips repeat so they never run out
@@ -336,27 +355,27 @@ const draw=()=>{
   $('gold').style.opacity=S((p-.8)/.17);
  }
  if(seen($('flavors'))){
-  const b=box($('flavors')),p=C(-b.top/(b.height-vh)),mid=e=>e.offsetLeft+e.offsetWidth/2,q=C((p-.05)/.9)*4,i=Math.min(3,Math.floor(q));
+  const b=box($('flavors')),p=C(-b.top/(b.height-vh)),mid=e=>e.offsetLeft+e.offsetWidth/2,q=C((p-.05)/.9)*3,i=Math.min(2,Math.floor(q));
   // each name takes its turn in the middle of the screen
   $('names').style.transform=`translateX(${vw/2-lerp(mid(names[i]),mid(names[i+1]),S((q-i)*1.5-.25))}px)`;
   const n=Math.round(q);if(n!==cur){cur=n;$('flavors').style.setProperty('--bg',F[n][0]);$('flavors').style.setProperty('--fg',F[n][1])}
   names.forEach((e,k)=>e.style.opacity=k===n?1:.28);
   // the photo for the flavor in the middle grows; its neighbours shrink and lean away
-  const s=$('snaps'),ph=[...s.children],at=[0,1,2,3,3],x=vw/2-lerp(mid(ph[at[i]]),mid(ph[at[i+1]]),S((q-i)*1.5-.25));
+  const s=$('snaps'),ph=[...s.children],at=[0,1,2,3],x=vw/2-lerp(mid(ph[at[i]]),mid(ph[at[i+1]]),S((q-i)*1.5-.25));
   s.style.transform=`translateX(${x}px)`;
   ph.forEach(e=>{const d=Math.max(-1,Math.min(1,(mid(e)+x-vw/2)/(vw*.5)));e.style.transform=`rotate(${d*7}deg) scale(${1.06-.26*Math.abs(d)})`});
  }
  if(seen(say)){const b=box(say),p=C((vh*.86-b.top)/(b.height+vh*.3));words.forEach((w,k)=>w.style.opacity=.28+.72*C(p*(words.length+4)-k))}
  if(seen($('local')))$('local').style.transform=`translateY(${lerp(2.8,-1,thru($('local').parentNode))}%) scale(${lerp(1.15,1,S(thru($('local').parentNode)*2))})`;
- if(seen($('drinks'))){
-  let n=0,m=1e9;li.forEach((e,k)=>{const b=box(e),d=Math.abs(b.top+b.height/2-vh*.5);if(d<m){m=d;n=k}});li.forEach((e,k)=>e.classList.toggle('on',k===n));
-// the new photo opens in a circle over the old one
-  const w=D[n][2];if(w!==shown){const old=cups[shown];shown=w;cups[w].style.transition='none';cups[w].classList.remove('on');cups[w].style.zIndex=++zTop;cups[w].offsetWidth;cups[w].style.transition='';cups[w].classList.add('on');setTimeout(()=>{if(cups[shown]!==old)old.classList.remove('on')},850)}
-  const b=box($('menu')),p=C((vh*.5-b.top)/b.height);cups.forEach(e=>e.firstChild.style.transform=`scale(${1.04+.22*p})`);
- }
+ // each glass fills from the bottom, one after another, with a wave on the surface that settles when full
+ if(seen($('glasses'))){const cols=vw>860?4:2;glasses.forEach((g,k)=>{
+  const b=box(g.parentNode),v=S((vh*(.98-.09*(k%cols))-b.top)/(vh*.62)),amp=2.6*Math.sin(Math.PI*v),y=102-104*v,ph=b.top/70+k;
+  let w='';for(let x=0;x<=100;x+=5)w+=`${x}% ${(y+amp*Math.sin(x/16+ph)).toFixed(1)}%,`;
+  g.firstChild.firstChild.style.clipPath=v>=1?'none':`polygon(${w}100% 101%,0 101%)`;
+  g.style.transform=`rotate(${(k%2?1:-1)*3*(1-v)}deg)`})}
+
  // each dish photo drifts inside its frame as the panels stack
  dishes.forEach(e=>{const b=box(e.parentNode);if(b.bottom>0&&b.top<vh)e.style.transform=`translateY(${lerp(7,-7,C((vh-b.top)/vh))}%)`});
- plates.forEach((e,k)=>{const v=S(thru(e.parentNode)*2.6);e.style.transform=`translateX(${(1-v)*(k%2?12:-12)}vw)`});
  if(seen($('r1').parentNode)){const v=thru($('r1').parentNode);$('r1').style.transform=`translateX(${-v*70}vw)`;$('r2').style.transform=`translateX(${-75+v*70}vw)`}
  {const v=S(C((vh-box($('bye').parentNode).top)/(vh*.7)));$('bye').style.transform=`rotate(${(1-v)*-14}deg) scale(${.8+.2*v})`}
 };
@@ -373,7 +392,7 @@ if(festive){
  glint=add($('shot'),'glint',[[42.7,13.1],[49.5,16.0],[63.2,15.9],[55.5,11.2],[53.6,20.8],[64.6,20.5],[64.4,23.8],[70.7,26.6],[82.7,26.2],[70.0,31.6],[97.0,32.0],[85.7,51.3],[68.9,54.4],[73.8,54.6],[4.0,61.6],[64.7,67.3],[17.5,65.1],[22.4,69.6],[71.0,69.6],[76.5,69.1],[93.7,71.8],[16.9,75.6],[78.6,77.3],[42.7,25.0],[60.5,17.1]].map(([x,y])=>`<i style="left:${x}%;top:${y}%;--d:${r(1.8,4).toFixed(1)}s;--w:-${r(0,4).toFixed(1)}s"></i>`).join(''));
 }
 let cur=-1,tick=0;const ask=()=>{if(!tick)tick=requestAnimationFrame(()=>{tick=0;if(!still.matches)draw()})};
-const mode=()=>{const on=!still.matches;root.classList.toggle('move',on);if(on)draw();else document.querySelectorAll('main [style],footer [style]').forEach(e=>{if(!e.closest('.dish,.arches,.cup,.dust,.scene i,.neon,.snow,.glint,.lights'))e.removeAttribute('style');else if(!e.closest(".dust,.scene i,.neon,.snow,.glint,.lights"))for(const k of ['transform','width','height','visibility'])e.style[k]=''})};
+const mode=()=>{const on=!still.matches;root.classList.toggle('move',on);if(on)draw();else document.querySelectorAll('main [style],footer [style]').forEach(e=>{if(!e.closest('.dish,.arches,.dust,.scene i,.neon,.snow,.glint,.lights'))e.removeAttribute('style');else if(!e.closest(".dust,.scene i,.neon,.snow,.glint,.lights"))for(const k of ['transform','width','height','visibility'])e.style[k]=''})};
 mode();still.addEventListener('change',mode);addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);addEventListener('load',ask);document.fonts?.ready.then(ask);
 document.querySelectorAll('a[href^="#"]').forEach(a=>a.onclick=e=>{e.preventDefault();const id=a.getAttribute('href').slice(1),o={behavior:still.matches?'auto':'smooth'};id==='top'?scrollTo({top:0,...o}):id==='flavors'?scrollTo({top:$('flavors').offsetTop+2,...o}):$(id).scrollIntoView(o)});
 // nav: the sign shrinks once you leave the top, and the section you're in is underlined
@@ -385,13 +404,17 @@ addEventListener('keydown',e=>{if(e.key==='Escape'&&sheet.classList.contains('op
 const place=()=>{$('nav').classList.toggle('small-nav',scrollY>60);
  lks.forEach(a=>{const b=$(a.hash.slice(1)).getBoundingClientRect(),m=innerHeight*.4;b.top<=m&&b.bottom>m?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})};
 place();addEventListener('scroll',place,{passive:true});
+// menu tabs; with scripts off, both halves simply show
+const tabs=[...document.querySelectorAll('.tabs button')],pick=(b,go)=>{tabs.forEach(t=>{const on=t===b,p=$(t.getAttribute('aria-controls'));t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;p.hidden=!on;p.classList.toggle('show',on&&go)})};
+pick(tabs[0]);tabs.forEach((t,k)=>{t.onclick=()=>pick(t,true);t.onkeydown=e=>{if(/^Arrow(Left|Right)$/.test(e.key)){const o=tabs[1-k];pick(o,true);o.focus()}}});
 // hours, minutes after midnight, Sunday first, read in the café's own time zone
-const H=[[510,870],[510,960],[510,960],[510,960],[510,960],[510,990],[510,990]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+// null means no hours are listed for that day
+const H=[[510,870],[420,1020],[420,1020],[420,1020],[420,1020],[420,1020],[510,990]],N=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
 const T=m=>`${(Math.floor(m/60)+11)%12+1}${m%60?':'+String(m%60).padStart(2,'0'):''}\u00a0${m<720?'am':'pm'}`;
 const clock=()=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Chicago',weekday:'long',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
- const d=N.indexOf(p.weekday),m=p.hour*60+ +p.minute,[o,c]=H[d],n=(d+1)%7;
- $('now').textContent='On regular hours, '+(m<o?`we open at ${T(o)} today.`:m<c?`we’re open until ${T(c)} today.`:`we’re back at ${T(H[n][0])} tomorrow.`);
- $('hours').innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr${i===d?' class="t"':''}><td>${N[i]}</td><td>${T(H[i][0])} to ${T(H[i][1])}</td></tr>`).join('')};
+ const d=N.indexOf(p.weekday),m=p.hour*60+ +p.minute,h=H[d];let k=1;while(!H[(d+k)%7])k++;const n=(d+k)%7;
+ $('now').textContent='On regular hours, '+(h&&m<h[0]?`we open at ${T(h[0])} today.`:h&&m<h[1]?`we’re open until ${T(h[1])} today.`:`we’re back at ${T(H[n][0])} ${k===1?'tomorrow':'on '+N[n]}.`);
+ $('hours').innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr${i===d?' class="t"':''}><td>${N[i]}</td><td>${H[i]?T(H[i][0])+' to '+T(H[i][1]):'Call ahead'}</td></tr>`).join('')};
 clock();setInterval(clock,6e4);
 }
 </script></body></html>

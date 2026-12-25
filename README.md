@@ -21,8 +21,9 @@ Then go to http://localhost:8000.
 
 All in `index.html`:
 
-- **Hours:** the `H` list near the end of the script, in minutes after midnight, Sunday first
-- **Drinks:** the `D` list in the script. The number at the end of each line picks the photo, counting from 0 in the `cup` block
+- **Hours:** the `H` list near the end of the script, in minutes after midnight, Sunday first. Use `null` for a closed day
+- **Menu and prices:** the `full-menu` section, one table row per item
+- **Featured drinks:** the list in the `glasses` block, each with its own photo
 - **Header photo:** the `big` image. If the new photo has a different shape, also update `R` (width/height) in the script
 - **Cream puff flavors:** the `names` list, with matching colors in the `F` list and photos in the `at` list in the script
 - **Crepes and waffles:** the `kitchen` section

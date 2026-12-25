@@ -305,7 +305,9 @@ footer p{max-width:none;margin-top:26px}
 .snow b{position:absolute;top:-12px;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:0;animation:snow var(--d) linear var(--w) infinite}
 @keyframes snow{6%{opacity:var(--o)}50%{transform:translate(var(--x),54vh)}88%{opacity:var(--o)}100%{transform:translate(0,108vh);opacity:0}}
 .nav .lights{position:absolute;align-items:flex-start;gap:0;top:100%;left:0;right:0;height:38px;display:flex;justify-content:space-between;pointer-events:none;overflow:hidden;transition:opacity .4s}
-.nav.small-nav .lights{opacity:0}
+.nav .lights{contain:layout paint;will-change:opacity;transform:translateZ(0)}
+.nav.small-nav .lights{opacity:0;visibility:hidden;transition:opacity .15s,visibility 0s .15s}
+.nav.small-nav .lights i::after{animation-play-state:paused}
 .lights i{flex:1 0 52px;height:9px;border-bottom:2px solid #2b110b;border-radius:0 0 50% 50%;position:relative}
 .lights i::after{content:"";position:absolute;left:50%;top:8px;width:8px;height:11px;margin-left:-4px;border-radius:45% 45% 50% 50%;background:var(--l);box-shadow:0 0 9px 2px var(--l);animation:bulb 3.6s ease-in-out var(--w) infinite alternate}
 @keyframes bulb{0%,45%{opacity:1}100%{opacity:.4}}

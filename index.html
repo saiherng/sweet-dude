@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SweetDude Coffee &amp; Café</title>
-<meta name="claude:search" content="Website for SweetDude Coffee & Café, a coffee shop in Clive, Iowa. Visitors scroll through real photos: arched windows of food photos that open up to fill the screen, a sliding row of cream puffs, drinks filling glasses, crepes and waffles, a full priced menu with drinks and food tabs, the story of the name, the cafe room lighting up bulb by bulb, a walk in through the storefront door, and hours, address and phone. Gold, red and espresso brown to match the logo. Also a cafe landing page or bakery site.">
+<meta name="claude:search" content="Website for SweetDude Coffee & Café, a coffee shop in Clive, Iowa. Visitors scroll through real photos: arched windows of food photos that open up to fill the screen, a sliding row of cream puffs, drinks filling glasses, crepes and waffles, a full priced menu with drinks and food tabs, the story of the name, a walk through the storefront door into the cafe as its lights come on, and hours, address and phone. Gold, red and espresso brown to match the logo. Also a cafe landing page or bakery site.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;600&display=swap">
 <style>
 :root{color-scheme:light;--custard:#d6ab5d;--espresso:#2b110b;--berry:#a40d09;--milk:#fff;--nav:88px}@media(max-width:1220px){:root{--nav:74px}}
@@ -204,12 +204,20 @@ html:not(.move) .snaps img{height:240px;max-width:100%;object-fit:cover}
 </div></section>
 
 <style>
-.room{position:relative;background:#1a0a06;color:#fff}
-.move .room{height:300vh}
-.room .view{position:relative;overflow:hidden}
-.move .room .view{position:sticky;top:0;height:100vh;height:100lvh;min-height:540px}
+.front{position:relative;background:#1d5ba8;color:#fff}
+.move .front{height:380vh}
+.front .view{position:relative;overflow:hidden}
+.move .front .view{position:sticky;top:0;height:100vh;height:100lvh;min-height:540px}
+.shop{position:relative;transform-origin:0 0}.move .shop{position:absolute;left:0;top:0;will-change:transform}
+.shop img{display:block;width:100%;height:auto}
+.shop::before{content:"";position:absolute;left:0;right:0;top:0;height:9%;background:linear-gradient(#1d5ba8,#1d5ba800)}
+.neon{position:absolute;border-radius:50%;background:radial-gradient(#ff5a3acc,#ff3a2055 40%,#ff3a2000 70%);animation:neon 6s linear infinite}
+@keyframes neon{0%,41%,47%,100%{opacity:.9}44%{opacity:.25}70%{opacity:.65}}
+#here{padding:40px 18px;text-align:center;font-size:clamp(40px,7vw,96px)}
+.move #here{position:absolute;z-index:1;left:0;right:0;padding:0 18px}
+.room{position:relative;overflow:hidden;background:#1a0a06;color:#fff}.move .room{position:absolute;inset:0;z-index:2;visibility:hidden}
 .scene{position:relative;aspect-ratio:1616/1080}
-.move .scene{position:absolute;left:0;top:0;width:max(100vw,150svh);transform-origin:50% 40%}
+.move .scene{position:absolute;left:0;top:0;width:max(100vw,150lvh);transform-origin:50% 40%}
 .scene img{display:block;width:100%;height:100%}
 .dim{position:absolute;inset:0;background:#120603;opacity:0}
 .scene i{position:absolute;width:9%;aspect-ratio:1;margin:-4.5% 0 0 -4.5%;border-radius:50%;background:radial-gradient(#fff3c8 0 6%,#ffc65c99 16%,#ff9a2e33 42%,#ff9a2e00 68%);opacity:0;transform:scale(.2);transition:opacity .5s,transform .7s cubic-bezier(.2,1.6,.4,1)}
@@ -219,30 +227,25 @@ html:not(.move) .snaps img{height:240px;max-width:100%;object-fit:cover}
 .dust{position:absolute;inset:0;pointer-events:none}
 .dust b{position:absolute;bottom:-14px;width:var(--s);height:var(--s);border-radius:50%;background:#ffd98a;opacity:0;animation:float var(--d) linear var(--w) infinite}
 @keyframes float{10%{opacity:.55}80%{opacity:.35}100%{transform:translate(var(--x),-105vh);opacity:0}}
-.room .say2{padding:40px max(5vw,18px)}
-.move .room .say2{position:absolute;inset:auto 0 0;padding:24vh max(5vw,18px) clamp(30px,7vh,70px);background:linear-gradient(#1a0a0600,#1a0a06e0 70%);opacity:0}
-.room .say2>*{max-width:1240px;margin-inline:auto}.room .say2 h2{font-size:clamp(46px,8vw,112px)}
-.room p{margin-top:12px;font-size:19px}.room ul{list-style:none;padding:0;margin-top:14px;margin-bottom:0;display:flex;flex-wrap:wrap;gap:4px 34px;font-weight:600;font-size:clamp(17px,1.6vw,21px)}
+.cz{position:relative;padding:44px max(5vw,18px)}
+.move .cz{position:absolute;inset:0;padding:calc(var(--nav) + 20px) max(5vw,18px) calc(24px + 100lvh - 100svh);display:grid;align-content:center;background:linear-gradient(90deg,#1f0b05c4,#1f0b0566 60%,#1f0b0540);opacity:0}
+.cz>div{width:100%;max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:24px 6vw;align-items:center}
+.cz h2{font-size:clamp(46px,7.2vw,104px);line-height:.92;white-space:nowrap;color:#fff3cf;text-shadow:0 0 14px #ffb84acc,0 0 46px #ff8a2a99}
+.cz p{margin-top:18px;font-size:clamp(17px,1.5vw,21px);max-width:26ch}
+.wall{--r:clamp(74px,14.5svh,128px);list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:var(--r);gap:18px;grid-template-areas:"win wifi cup" "win puff out" "acc puff out"}
+.wall li{padding:9px;border-radius:3px;background:linear-gradient(135deg,#f7dc97,#b5812e 38%,#f0cd7d 56%,#8d5f1e);box-shadow:0 10px 22px #0008,inset 0 0 0 1px #6b4515;transform-origin:50% -30px}
+.wall img,.wall span{display:grid;width:100%;height:100%;box-shadow:0 0 0 1px #6b4515}
+.wall img{object-fit:cover}
+.wall span{place-items:center;text-align:center;padding:6px;background:#f6e6bd;color:var(--berry);font:400 clamp(18px,1.9vw,27px)/1.05 "Bagel Fat One",Figtree,sans-serif}
+.wall li:nth-child(1){grid-area:win;rotate:-1.6deg}.wall li:nth-child(2){grid-area:wifi;rotate:1.4deg}.wall li:nth-child(3){grid-area:cup;border-radius:50%;justify-self:center;aspect-ratio:1;height:100%}.wall li:nth-child(3) img{border-radius:50%}
+.wall li:nth-child(4){grid-area:puff;rotate:-1deg}.wall li:nth-child(4) img{object-position:44% 40%}.wall li:nth-child(5){grid-area:out;align-self:center;height:calc(var(--r)*1.35);rotate:2deg}.wall li:nth-child(5) span{background:var(--berry);color:#f6e6bd}.wall li:nth-child(6){grid-area:acc;rotate:1deg}
+.wall li:nth-child(1) img{object-position:50% 58%}
+@media(max-width:900px) and (min-height:521px){.move .cz{background:linear-gradient(#1f0b0599,#1f0b0573)}.cz>div{max-width:620px;grid-template-columns:minmax(0,1fr);gap:26px}.cz p{max-width:none;margin-top:10px}.wall{--r:10.5svh;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:var(--r) var(--r) 15svh 9svh;gap:12px;grid-template-areas:"wifi win" "out win" "cup puff" "acc acc"}.wall li{padding:7px}.wall li:nth-child(5){height:auto;align-self:stretch}.wall span{font-size:clamp(20px,3.4vw,28px)}}
 html:not(.move) .dust{display:none}
 </style>
-<section class="room" id="room"><div class="view"><div class="scene" id="scene"><img loading="lazy" decoding="async" src="img/inside.webp" width="1616" height="1080" alt="Inside SweetDude: string lights over wooden tables, red walls covered in gold frames, and the espresso bar"><div class="dim" id="dim"></div><i style="left:86.6%;top:10.0%;--d:3.5s;--w:-3.1s"></i><i style="left:63.1%;top:35.3%;--d:4.6s;--w:-4.3s"></i><i style="left:21.2%;top:25.5%;--d:5.1s;--w:-0.4s"></i><i style="left:60.6%;top:15.3%;--d:4.3s;--w:-3.4s"></i><i style="left:46.2%;top:17.9%;--d:4.0s;--w:-0.9s"></i><i style="left:81.1%;top:22.3%;--d:3.9s;--w:-0.4s"></i><i style="left:84.6%;top:20.3%;--d:5.2s;--w:-4.3s"></i><i style="left:55.4%;top:39.6%;--d:4.1s;--w:-1.5s"></i><i style="left:34.0%;top:25.7%;--d:5.1s;--w:-2.9s"></i><i style="left:77.2%;top:14.8%;--d:5.1s;--w:-4.2s"></i><i style="left:77.8%;top:24.5%;--d:4.0s;--w:-2.1s"></i><i style="left:57.7%;top:37.9%;--d:4.3s;--w:-2.2s"></i><i style="left:31.5%;top:13.1%;--d:3.1s;--w:-1.5s"></i><i style="left:60.0%;top:18.8%;--d:4.9s;--w:-0.2s"></i><i style="left:2.2%;top:32.6%;--d:2.7s;--w:-3.1s"></i><i style="left:97.3%;top:11.1%;--d:3.4s;--w:-2.7s"></i><i style="left:13.4%;top:11.8%;--d:3.9s;--w:-1.7s"></i><i style="left:54.6%;top:24.8%;--d:5.4s;--w:-1.0s"></i><i style="left:71.7%;top:23.6%;--d:3.8s;--w:-1.0s"></i><i style="left:60.1%;top:37.5%;--d:4.4s;--w:-1.4s"></i><i style="left:18.1%;top:3.2%;--d:3.6s;--w:-3.7s"></i><i style="left:68.3%;top:26.4%;--d:3.5s;--w:-2.8s"></i><i style="left:11.8%;top:17.3%;--d:5.1s;--w:-0.5s"></i><i style="left:27.8%;top:16.7%;--d:2.8s;--w:-1.1s"></i><i style="left:70.8%;top:7.6%;--d:4.7s;--w:-3.1s"></i><i style="left:53.2%;top:1.1%;--d:3.3s;--w:-1.7s"></i><i style="left:66.0%;top:34.7%;--d:3.1s;--w:-2.3s"></i><i style="left:6.8%;top:21.5%;--d:2.7s;--w:-3.5s"></i><i style="left:42.1%;top:17.2%;--d:5.1s;--w:-4.8s"></i><i style="left:7.9%;top:29.0%;--d:4.7s;--w:-4.8s"></i><i class="big-b" style="left:71.2%;top:31.9%;--d:6s;--w:-1s"></i><i class="big-b" style="left:95.6%;top:21.5%;--d:6s;--w:-1s"></i></div><div class="dust" aria-hidden="true"><b style="left:6%;--s:6px;--d:22s;--w:-16s;--x:-11px"></b><b style="left:91%;--s:8px;--d:20s;--w:-6s;--x:-37px"></b><b style="left:45%;--s:5px;--d:15s;--w:-19s;--x:-20px"></b><b style="left:5%;--s:4px;--d:13s;--w:-16s;--x:-16px"></b><b style="left:31%;--s:5px;--d:22s;--w:-8s;--x:-35px"></b><b style="left:9%;--s:4px;--d:13s;--w:-14s;--x:-42px"></b><b style="left:8%;--s:7px;--d:14s;--w:-20s;--x:-45px"></b><b style="left:53%;--s:9px;--d:16s;--w:-20s;--x:-3px"></b><b style="left:26%;--s:7px;--d:11s;--w:-8s;--x:-30px"></b><b style="left:86%;--s:10px;--d:16s;--w:-1s;--x:-29px"></b><b style="left:26%;--s:5px;--d:14s;--w:-17s;--x:-43px"></b><b style="left:9%;--s:10px;--d:17s;--w:-20s;--x:-12px"></b><b style="left:87%;--s:9px;--d:20s;--w:-15s;--x:-1px"></b><b style="left:13%;--s:5px;--d:21s;--w:-18s;--x:51px"></b><b style="left:35%;--s:9px;--d:20s;--w:-13s;--x:38px"></b><b style="left:53%;--s:9px;--d:19s;--w:-5s;--x:51px"></b></div>
-<div class="say2" id="glow"><h2>Get cozy.</h2><p>Bring a friend, a deadline or a book. The room is small, and you’re welcome in it.</p><ul><li>Free Wi-Fi</li><li>Plenty of outlets</li><li>Wheelchair accessible</li></ul></div></div></section>
-
-<style>
-.front{position:relative;background:#1d5ba8;color:#fff}
-.move .front{height:300vh}
-.front .view{position:relative;overflow:hidden}
-.move .front .view{position:sticky;top:0;height:100vh;height:100lvh;min-height:540px}
-.shop{position:relative;transform-origin:0 0}.move .shop{position:absolute;left:0;top:0}
-.shop img{display:block;width:100%;height:auto}
-.shop::before{content:"";position:absolute;left:0;right:0;top:0;height:9%;background:linear-gradient(#1d5ba8,#1d5ba800)}
-.neon{position:absolute;border-radius:50%;background:radial-gradient(#ff5a3acc,#ff3a2055 40%,#ff3a2000 70%);animation:neon 6s linear infinite}
-@keyframes neon{0%,41%,47%,100%{opacity:.9}44%{opacity:.25}70%{opacity:.65}}
-.front h2{padding:40px 18px;text-align:center;font-size:clamp(40px,7vw,96px)}
-.move .front h2{position:absolute;z-index:1;left:0;right:0;padding:0 18px}
-.gold{position:absolute;inset:0;background:var(--custard);opacity:0;pointer-events:none}
-</style>
-<section class="front" id="front"><div class="view"><h2 id="here">You found us.</h2><div class="shop" id="shop"><img loading="lazy" decoding="async" src="img/storefront.webp" width="1440" height="1440" alt="SweetDude storefront: white sign over the awning, painted windows, and the number 9763 above the door"><div class="neon" style="left:69%;top:61.8%;width:11%;height:7%"></div><div class="neon" style="left:61.5%;top:62%;width:8.5%;height:7%;animation-delay:-2.5s"></div></div><div class="gold" id="gold"></div></div></section>
+<section class="front" id="front"><div class="view"><h2 id="here">You found us.</h2><div class="shop" id="shop"><img loading="lazy" decoding="async" src="img/storefront.webp" width="1440" height="1440" alt="SweetDude storefront: white sign over the awning, painted windows, and the number 9763 above the door"><div class="neon" style="left:69%;top:61.8%;width:11%;height:7%"></div><div class="neon" style="left:61.5%;top:62%;width:8.5%;height:7%;animation-delay:-2.5s"></div></div><div class="room" id="room"><div class="scene" id="scene"><img loading="lazy" decoding="async" src="img/inside.webp" width="1616" height="1080" alt="Inside SweetDude: string lights over wooden tables, red walls covered in gold frames, and the espresso bar"><div class="dim" id="dim"></div><i style="left:86.6%;top:10.0%;--d:3.5s;--w:-3.1s"></i><i style="left:63.1%;top:35.3%;--d:4.6s;--w:-4.3s"></i><i style="left:21.2%;top:25.5%;--d:5.1s;--w:-0.4s"></i><i style="left:60.6%;top:15.3%;--d:4.3s;--w:-3.4s"></i><i style="left:46.2%;top:17.9%;--d:4.0s;--w:-0.9s"></i><i style="left:81.1%;top:22.3%;--d:3.9s;--w:-0.4s"></i><i style="left:84.6%;top:20.3%;--d:5.2s;--w:-4.3s"></i><i style="left:55.4%;top:39.6%;--d:4.1s;--w:-1.5s"></i><i style="left:34.0%;top:25.7%;--d:5.1s;--w:-2.9s"></i><i style="left:77.2%;top:14.8%;--d:5.1s;--w:-4.2s"></i><i style="left:77.8%;top:24.5%;--d:4.0s;--w:-2.1s"></i><i style="left:57.7%;top:37.9%;--d:4.3s;--w:-2.2s"></i><i style="left:31.5%;top:13.1%;--d:3.1s;--w:-1.5s"></i><i style="left:60.0%;top:18.8%;--d:4.9s;--w:-0.2s"></i><i style="left:2.2%;top:32.6%;--d:2.7s;--w:-3.1s"></i><i style="left:97.3%;top:11.1%;--d:3.4s;--w:-2.7s"></i><i style="left:13.4%;top:11.8%;--d:3.9s;--w:-1.7s"></i><i style="left:54.6%;top:24.8%;--d:5.4s;--w:-1.0s"></i><i style="left:71.7%;top:23.6%;--d:3.8s;--w:-1.0s"></i><i style="left:60.1%;top:37.5%;--d:4.4s;--w:-1.4s"></i><i style="left:18.1%;top:3.2%;--d:3.6s;--w:-3.7s"></i><i style="left:68.3%;top:26.4%;--d:3.5s;--w:-2.8s"></i><i style="left:11.8%;top:17.3%;--d:5.1s;--w:-0.5s"></i><i style="left:27.8%;top:16.7%;--d:2.8s;--w:-1.1s"></i><i style="left:70.8%;top:7.6%;--d:4.7s;--w:-3.1s"></i><i style="left:53.2%;top:1.1%;--d:3.3s;--w:-1.7s"></i><i style="left:66.0%;top:34.7%;--d:3.1s;--w:-2.3s"></i><i style="left:6.8%;top:21.5%;--d:2.7s;--w:-3.5s"></i><i style="left:42.1%;top:17.2%;--d:5.1s;--w:-4.8s"></i><i style="left:7.9%;top:29.0%;--d:4.7s;--w:-4.8s"></i><i class="big-b" style="left:71.2%;top:31.9%;--d:6s;--w:-1s"></i><i class="big-b" style="left:95.6%;top:21.5%;--d:6s;--w:-1s"></i></div><div class="dust" aria-hidden="true"><b style="left:6%;--s:6px;--d:22s;--w:-16s;--x:-11px"></b><b style="left:91%;--s:8px;--d:20s;--w:-6s;--x:-37px"></b><b style="left:45%;--s:5px;--d:15s;--w:-19s;--x:-20px"></b><b style="left:5%;--s:4px;--d:13s;--w:-16s;--x:-16px"></b><b style="left:31%;--s:5px;--d:22s;--w:-8s;--x:-35px"></b><b style="left:9%;--s:4px;--d:13s;--w:-14s;--x:-42px"></b><b style="left:8%;--s:7px;--d:14s;--w:-20s;--x:-45px"></b><b style="left:53%;--s:9px;--d:16s;--w:-20s;--x:-3px"></b><b style="left:26%;--s:7px;--d:11s;--w:-8s;--x:-30px"></b><b style="left:86%;--s:10px;--d:16s;--w:-1s;--x:-29px"></b><b style="left:26%;--s:5px;--d:14s;--w:-17s;--x:-43px"></b><b style="left:9%;--s:10px;--d:17s;--w:-20s;--x:-12px"></b><b style="left:87%;--s:9px;--d:20s;--w:-15s;--x:-1px"></b><b style="left:13%;--s:5px;--d:21s;--w:-18s;--x:51px"></b><b style="left:35%;--s:9px;--d:20s;--w:-13s;--x:38px"></b><b style="left:53%;--s:9px;--d:19s;--w:-5s;--x:51px"></b></div>
+<div class="cz" id="glow"><div><div><h2>Get cozy.</h2><p>Bring a friend, a deadline or a book. The room is small, and you’re welcome in it.</p></div>
+<ul class="wall" id="wall"><li><img loading="lazy" decoding="async" src="img/croissants.webp" alt="Two croissants on a plate with a cup of black coffee"></li><li><span>Free Wi-Fi</span></li><li><img loading="lazy" decoding="async" src="img/latte-heart.webp" alt="Latte with a heart in the foam on a marble board"></li><li><img loading="lazy" decoding="async" src="img/pumpkin-spice.webp" alt="Hot drink with whipped cream and a cinnamon stick among little pumpkins"></li><li><span>Plenty of outlets</span></li><li><span>Wheelchair accessible</span></li></ul></div></div></div></div></section>
 
 <style>
 .visit{background:var(--custard)}
@@ -264,14 +267,14 @@ tr+tr td{border-top:2px solid #34150c22}tr.t td{background:var(--espresso);color
 </main>
 
 <style>
-footer{background:var(--custard);text-align:center;padding:0 18px 40px;overflow:hidden}
-footer img{display:block;width:min(420px,72vw);height:auto;margin:auto;transform-origin:50% 100%}
+footer{background:var(--custard);text-align:center;padding:36px 18px 40px;overflow:hidden}
+footer img{display:block;width:min(250px,48vw);height:auto;margin:auto;transform-origin:50% 100%}
 footer p{max-width:none;margin-top:26px}
 </style>
 <footer><img loading="lazy" decoding="async" id="bye" src="img/logo.webp" width="760" height="1100" alt="SweetDude Coffee &amp; Café, established 2022"><p>9763 University Ave, Clive, Iowa</p></footer>
 <style>
-.move .cozy,.move .room .say2{padding-bottom:calc(clamp(28px,6vh,60px) + 100lvh - 100svh)}.move .slide{padding-bottom:calc(100lvh - 100svh)}
-@media(max-width:700px),(max-height:520px){.move .hero{height:240vh}.move .room{height:220vh}.move .puffs{height:310vh}.move .front{height:230vh}}
+.move .cozy{padding-bottom:calc(clamp(28px,6vh,60px) + 100lvh - 100svh)}.move .slide{padding-bottom:calc(100lvh - 100svh)}
+@media(max-width:700px),(max-height:520px){.move .hero{height:240vh}.move .puffs{height:310vh}.move .front{height:320vh}}
 /* short phones held upright */
 @media(max-width:600px) and (max-height:720px){.hi{padding-top:142px;padding-bottom:18px;gap:18px}h1{font-size:16vw}.hi div{gap:18px}.hi p{font-size:16px;line-height:1.4}}
 /* phones held sideways */
@@ -279,12 +282,12 @@ footer p{max-width:none;margin-top:26px}
 :root{--nav:56px}.nav:not(.small-nav){height:62px}.nav .go{min-height:44px}
 .nav .sign,.nav.small-nav .sign{width:92px;margin-left:-46px;height:80px;padding-top:5px;border-radius:0 0 46px 46px}.sign img,.nav.small-nav .sign img{height:64px}
 .sheet{padding-top:92px}.sheet a{font-size:28px;padding:6px 0}
-.move .stage,.move .slide,.move .room .view,.move .front .view{min-height:0}
+.move .stage,.move .slide,.move .front .view{min-height:0}
 .hi{padding:86px 18px 14px;gap:16px}h1{font-size:min(9.5vw,17.5svh)}.hi p{font-size:16px;line-height:1.4}
-.move .cozy,.move .room .say2{padding-top:16vh}.room .say2 h2,.cozy h2{font-size:44px}.room p,.cozy p{font-size:16px;margin-top:6px}.room ul{font-size:16px;margin-top:6px}
+.move .cozy{padding-top:16vh}.cozy h2{font-size:44px}.cozy p{font-size:16px;margin-top:6px}.move .cz{padding-top:66px}.cz h2{font-size:52px}.cz p{font-size:16px;margin-top:8px}.wall{--r:21svh;gap:10px}.wall li{padding:6px}.wall span{font-size:17px}
 .move .slide{padding-top:66px;gap:8px}.names{font-size:min(20svh,15vw)}.snaps img{height:42svh}.move .under{font-size:15px;max-width:none}
 .dish{min-height:0}.dish figure{min-height:0}.dish div{padding:16px 5vw}.dish h3{font-size:clamp(28px,5vw,44px)}.dish p{font-size:16px;margin-top:8px}
-.front h2{font-size:40px}.band{padding-block:56px}
+#here{font-size:40px}.band{padding-block:56px}
 }
 @media(max-height:520px) and (min-width:761px){.kitchen .top{padding-bottom:36px}}
 </style>
@@ -310,6 +313,7 @@ const $=i=>document.getElementById(i),C=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),S
 // background and text color for each cream puff flavor
 const F=[['#f6e6bd','#2b110b'],['#a9c25c','#1f2a0a'],['#e9a23b','#2b110b'],['#2b110b','#f3d79c']];
 const glasses=[...document.querySelectorAll('.tumbler')];
+const frames=[...document.querySelectorAll('#wall li')];
 const bulbs=[...document.querySelectorAll('#scene i')];
 
 const names=[...$('names').children],dishes=[...document.querySelectorAll('.dish img')],root=document.documentElement,still=matchMedia('(prefers-reduced-motion:reduce)');
@@ -337,22 +341,23 @@ const draw=()=>{
   hi.style.opacity=1-S(t/.45);hi.style.transform=`translateY(${-t*30}vh)`;hi.style.visibility=t>.6?'hidden':'';
   const z=S((t-.95)/.45);$('cozy').style.opacity=z;$('cozy').style.transform=`translateY(${(1-z)*40}px)`;
  }
- if(seen($('room'))){
-  // the room starts dark; the bulbs come on one at a time and the camera eases back
-  const b=box($('room')),p=C(-b.top/(b.height-vh)),on=C((p-.04)/.56),sc=$('scene'),W=sc.offsetWidth,z=lerp(1.28,1.03,S(p/.9));
-  $('dim').style.opacity=.88*(1-S(on));
-  bulbs.forEach((e,k)=>e.classList.toggle('lit',on>(k+1)/(bulbs.length+1)));
-  const over=Math.max(0,W-vw),spare=Math.max(0,sc.offsetHeight-$('glow').parentNode.offsetHeight);
-  sc.style.transform=`translate(${-over*lerp(.12,.8,S(p))}px,${-spare*.25}px) scale(${z})`;
-  const g=S((p-.55)/.2);$('glow').style.opacity=g;$('glow').style.transform=`translateY(${(1-g)*50}px)`;
- }
  if(seen($('front'))){
-  // look up at the sign, pan down, then walk in through the door
-  const b=box($('front')),h=$('gold').offsetHeight,p=C(-b.top/(b.height-h)),size=vw>=h?vw*1.006:vw*1.18,nav=$('nav').offsetHeight,q=S(p/.45),sky=size<=h-nav,e=S((p-(sky?.16:.42))/(sky?.74:.5)),
-   z=lerp(1,Math.max(2.1,.49*h/(.2*size)),e),y0=size>h-nav?nav-10:h-size,ty=lerp(lerp(y0,h-size,q),h*.52-.8*size*z,e);
-  $('shop').style.width=size+'px';$('shop').style.transform=`translate(${vw/2-.499*size*z}px,${ty}px) scale(${z})`;
-  const H=$('here');H.style.top=Math.max(nav+18,(nav+30+y0+size*.21-H.offsetHeight)/2)+'px';H.style.opacity=1-S(p/.22);H.style.transform=`translateY(${-p*h*.7}px)`;
-  $('gold').style.opacity=S((p-.8)/.17);
+  // look up at the sign, pan down, walk through the front door, then the lights come on inside
+  const b=box($('front')),h=$('room').offsetHeight,p=C(-b.top/(b.height-h)),size=vw>=h?vw*1.006:vw*1.18,nav=$('nav').offsetHeight,tall=size<=h-nav,
+   q=S(p/.2),e=C((p-(tall?.08:.19))/(tall?.47:.36)),y0=tall?h-size:nav-10,
+   // the door is 11.8% of the photo wide and 32% tall: zoom until it is bigger than the screen
+   z=Math.max(vw/(.118*size),h/(.32*size),1.5)*1.06,Z=z**(e*e*(2-e)),ty=Math.max(h*.5,h-.195*size*Z)-.805*size*Z+(1-q)*(y0-h+size);
+  $('shop').style.width=size+'px';$('shop').style.transform=`translate(${vw/2-.5*size*Z}px,${ty}px) scale(${Z})`;
+  const H=$('here');H.style.top=Math.max(nav+18,(nav+30+y0+size*.21-H.offsetHeight)/2)+'px';H.style.opacity=1-S(p/.12);H.style.transform=`translateY(${-p*h}px)`;
+  // the café shows through the doorway, which grows until you are inside
+  const R=$('room'),inn=S((e-.12)/.3),x0=Math.max(0,vw/2-.059*size*Z),t=ty+.645*size*Z,bt=h-(ty+.965*size*Z);
+  R.style.visibility=inn>0?'visible':'hidden';R.style.opacity=inn;R.style.clipPath=e>=1?'none':`inset(${Math.max(0,t)}px ${x0}px ${Math.max(0,bt)}px ${x0}px)`;
+  const on=C((p-.4)/.36),r=C((p-.25)/.75),sc=$('scene'),over=Math.max(0,sc.offsetWidth-vw),spare=Math.max(0,sc.offsetHeight-h);
+  $('dim').style.opacity=.8*(1-S(on));bulbs.forEach((el,k)=>el.classList.toggle('lit',on>(k+1)/(bulbs.length+1)));
+  sc.style.transform=`translate(${-over*lerp(.3,.75,S(r))}px,${-spare*.3}px) scale(${lerp(1.3,1.03,S(r))})`;
+// the frames drop in one by one and swing until they settle on the wall
+  $('glow').style.opacity=S((p-.6)/.12);
+  frames.forEach((f,k)=>{const v=S((p-.62-.036*k)/.15);f.style.transform=`translateY(${-(1-v)*110}vh) rotate(${(Math.sin(v*11+k)*(1-v)*14).toFixed(2)}deg)`});
  }
  if(seen($('flavors'))){
   const b=box($('flavors')),p=C(-b.top/(b.height-vh)),mid=e=>e.offsetLeft+e.offsetWidth/2,q=C((p-.05)/.9)*3,i=Math.min(2,Math.floor(q));
@@ -386,7 +391,7 @@ if(festive){
  const r=(a,b)=>a+Math.random()*(b-a),add=(to,cls,html,first)=>{const e=document.createElement('div');e.className=cls;e.setAttribute('aria-hidden','true');e.innerHTML=html;first?to.prepend(e):to.append(e);return e};
  const snow=(to,n,first)=>add(to,'snow',Array.from({length:innerWidth<700?Math.round(n*.6):n},()=>`<b style="left:${r(0,100).toFixed(1)}%;--s:${r(3,8).toFixed(1)}px;--o:${r(.35,.85).toFixed(2)};--d:${r(9,19).toFixed(1)}s;--w:-${r(0,19).toFixed(1)}s;--x:${r(-50,50).toFixed(0)}px"></b>`).join(''),first);
  snow(document.querySelector('.hero .stage'),34,true);
- snow($('shop').parentNode,44).after($('gold'));
+ snow($('shop').parentNode,44).after($('room'));
  const L=['#ffd76a','#ff9a55','#fff1cf','#86d17c'];
  add($('nav'),'lights',Array.from({length:Math.ceil(innerWidth/64)},(_,k)=>`<i style="--l:${L[k%4]};--w:-${(k%5)*1.3}s"></i>`).join(''),true);
  glint=add($('shot'),'glint',[[42.7,13.1],[49.5,16.0],[63.2,15.9],[55.5,11.2],[53.6,20.8],[64.6,20.5],[64.4,23.8],[70.7,26.6],[82.7,26.2],[70.0,31.6],[97.0,32.0],[85.7,51.3],[68.9,54.4],[73.8,54.6],[4.0,61.6],[64.7,67.3],[17.5,65.1],[22.4,69.6],[71.0,69.6],[76.5,69.1],[93.7,71.8],[16.9,75.6],[78.6,77.3],[42.7,25.0],[60.5,17.1]].map(([x,y])=>`<i style="left:${x}%;top:${y}%;--d:${r(1.8,4).toFixed(1)}s;--w:-${r(0,4).toFixed(1)}s"></i>`).join(''));
